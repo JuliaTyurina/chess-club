@@ -1,0 +1,120 @@
+.horse {
+    position: absolute;
+    bottom: -24px;
+    left: calc(50% - 40px);
+    width: 100px;
+    transform-origin: center bottom;
+    will-change: transform;
+    animation: horseMotion 18s linear forwards;
+}
+
+.horse::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 25px;
+    width: 12px;
+    height: 10px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    background: radial-gradient(circle at 45% 63%, #000 0 55%, transparent 41%), #fff;
+    box-sizing: border-box;
+    transform-origin: 50% 50%;
+    animation: eyeBlink 12s linear forwards;
+}
+
+@keyframes horseMotion {
+    /* Появление и стояние */
+    0% {
+        transform: translateX(0) scaleX(1) rotate(0deg);
+    }
+    8% {
+        transform: translateX(0) scaleX(1) rotate(0deg);
+    }
+    /*12% {*/
+    /*    transform: translateX(0) translateY(0) scaleX(1) rotate(0deg);*/
+    /*}*/
+
+    /* Быстрый поворот */
+    10% {
+        transform: translateX(0) translateY(0) scaleX(-1) rotate(0deg);
+    }
+
+    11% {
+        transform: translateX(0) translateY(0) scaleX(-1) rotate(0deg);
+    }
+
+    /* Скачки вправо */
+    12% {
+        transform: translateX(5vw) translateY(-12px) scaleX(-1) rotate(0deg);
+    }
+    13% {
+        transform: translateX(10vw) translateY(0) scaleX(-1) rotate(0deg);
+    }
+    14% {
+        transform: translateX(20vw) translateY(-12px) scaleX(-1) rotate(0deg);
+    }
+    15% {
+        transform: translateX(30vw) translateY(0) scaleX(-1) rotate(0deg);
+    }
+    16% {
+        transform: translateX(40vw) translateY(-12px) scaleX(-1) rotate(0deg);
+    }
+    17% {
+        transform: translateX(50vw) translateY(0) scaleX(-1) rotate(0deg);
+    }
+    18% {
+        transform: translateX(60vw) translateY(-12px) scaleX(-1) rotate(0deg);
+    }
+
+    /* Падение на ленту */
+    19% {
+        transform: translateX(60vw) translateY(60px) scaleX(-1) rotate(-90deg);
+    }
+
+    /* Лежит на ленте и едет влево */
+    20% {
+        transform: translateX(60vw) translateY(-20%) scaleX(-1) scaleY(-1) rotate(-90deg);
+    }
+    100% {
+        transform: translateX(-100vw) translateY(-20%) scaleX(-1) scaleY(-1) rotate(-90deg);
+    }
+}
+
+@keyframes eyeBlink {
+    0%, 5% {
+        transform: scaleY(0);
+    }
+    6% {
+        transform: scaleY(1);
+    }
+    7% {
+        transform: scaleY(0);
+    }
+    8%, 100% {
+        transform: scaleY(1);
+    }
+
+}
+
+@media (min-width: 400px) and (max-width: 1199px){
+    .horse {
+        display: none;
+    }
+}
+
+@media (min-width: 1200px) {
+    .horse {
+        position: absolute;
+        bottom: -64px;
+        left: calc(50% + 152px);
+        width: 210px;
+    }
+
+    .horse::after {
+        top: 58px;
+        left: 48px;
+        width: 16px;
+        height: 14px;
+    }
+}

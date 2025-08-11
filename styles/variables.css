@@ -1,0 +1,42 @@
+:root {
+    --container-width: 1262px;
+    --container-padding: 20px;
+
+    --transition: .2s ease;
+
+    --project-color-1: #1f1f1f;
+    --project-color-2: #313131;
+    --project-color-3: #d6d6d6;
+    --project-color-4: #fff;
+    --project-color-5: #f54932;
+    --project-color-6: #3057a2;
+    --project-color-7: #fbce51;
+    --project-color-8: #e9ded4;
+    --project-color-9: #d0d0d0;
+    --project-color-10: #6f6f6f;
+
+    /*текст*/
+    --color-text-primary: var(--project-color-2);
+    --color-text-secondary: var(--project-color-10);
+    --color-text-contrast: var(--project-color-4);
+    --color-text-accent: var(--project-color-5);
+    --color-text-accent-2: var(--project-color-6);
+
+    /*фон*/
+    --color-background-primary: var(--project-color-4);
+    --color-background-secondary: var(--project-color-8);
+    --color-background-accent: var(--project-color-5);
+
+    /*бордеры*/
+    --color-stroke-primary: var(--project-color-2);
+    --color-stroke-secondary: var(--project-color-9);
+    --color-stroke-accent: var(--project-color-5);
+
+    /*кнопка*/
+    --color-button-primary: var(--project-color-1);
+    --color-button-primary-hover: var(--project-color-7);
+    --color-button-primary-disabled: var(--project-color-3);
+
+    /*ссылка*/
+    --color-link-primary: var(--project-color-6);
+}

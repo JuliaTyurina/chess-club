@@ -1,0 +1,9 @@
+.footer {
+    padding: 40px 0 60px;
+    background-color: var(--color-background-secondary);
+}
+
+.footer__text {
+    color: var(--color-text-primary);
+    opacity: 0.6;
+}

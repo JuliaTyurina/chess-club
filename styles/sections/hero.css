@@ -1,0 +1,140 @@
+.hero {
+    position: relative;
+    padding-top: 90px;
+    padding-bottom: 284px;
+    background-color: var(--color-background-secondary);
+    background-image: url("../../images/hero-back-mobile.png");
+    background-repeat: no-repeat;
+    background-size: 887px 410px;
+    background-position: right -110px bottom -24px;
+    overflow: hidden;
+}
+
+.hero:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("../../images/hero-texture-mobile.png");
+    background-size: cover;
+    mix-blend-mode: color-burn;
+    pointer-events: none;
+}
+
+.hero__content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero__subtitle {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+    font-family: "Merriweather", serif;
+    font-size: clamp(36px, 1.616rem + 2.71vw, 60px);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.1;
+    text-transform: uppercase;
+    max-width: 542px;
+
+}
+
+.hero__subtitle-left {
+    letter-spacing: 1.236px;
+    text-align: left;
+}
+
+.hero__subtitle-center {
+    padding-left: 8px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.hero__subtitle-right {
+    text-align: right;
+    letter-spacing: 0.5px;
+}
+
+.hero__descr {
+    margin-bottom: 32px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.hero__links {
+    display: flex;
+    flex-direction: column;
+    row-gap: 14px;
+}
+
+@media (max-width: 1023px) {
+
+    .hero__links .btn-transparent {
+        outline: unset;
+        background-color: var(--color-background-primary);
+        opacity: 0.9;
+    }
+
+    .hero__links .btn-transparent:hover {
+        opacity: 1;
+        color: var(--color-text-primary);
+    }
+}
+
+@media (min-width: 768px) {
+    .hero {
+        padding-top: 124px;
+        padding-bottom: 130px;
+    }
+
+    .hero:before {
+        background-size: unset;
+        background-repeat: repeat;
+    }
+
+    .hero__content {
+        max-width: 542px;
+    }
+
+    .hero__links {
+        flex-direction: row;
+        column-gap: 16px;
+    }
+
+    .hero__links a {
+        width: 50%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        background-image: url("../../images/hero-back.png");
+        background-repeat: no-repeat;
+        background-size: 1604px 795px;
+        background-position: center bottom -50px;
+    }
+
+    .hero__subtitle {
+        margin-bottom: 24px;
+    }
+
+    .hero__descr {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .hero__subtitle-left {
+        letter-spacing: 2px;
+    }
+
+    .hero__subtitle-center {
+        padding-left: unset;
+        letter-spacing: 1.5px;
+    }
+
+    .hero__subtitle-right {
+        letter-spacing: 1.5px;
+    }
+}
+

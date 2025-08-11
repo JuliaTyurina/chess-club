@@ -1,0 +1,53 @@
+.marquee {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-background-accent);
+    padding: 10px 0;
+    z-index: 1;
+}
+
+.marquee__inner {
+    display: flex;
+    width: max-content;
+    animation: scroll 50s linear infinite;
+}
+
+.marquee__group {
+    display: flex;
+}
+
+.marquee__text {
+    display: flex;
+    font-family: "Merriweather", serif;
+    font-size: clamp(16px, 0.841rem + 0.68vw, 22px);
+    color: var(--color-text-contrast);
+    line-height: 1.1;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.marquee__text:after {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin: auto 8px;
+    background-color: var(--color-background-primary);
+    border-radius: 50%;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .marquee {
+        padding: 18px 0;
+    }
+}
